@@ -1,27 +1,27 @@
 {
   "contributor": "0x1F010adeD49AaDbFCf5D9D86337BC609518073cA",
   "network": "Ethereum Sepolia testnet (chain 11155111)",
-  "total_rows": 561,
+  "total_rows": 741,
   "status_totals": {
-    "rejected": 63,
-    "quarantine": 389,
-    "admitted": 109
+    "quarantine": 473,
+    "admitted": 157,
+    "rejected": 111
   },
   "intents": {
     "CODE_REVIEW_GENERAL": {
-      "admitted": 23,
-      "quarantine": 38,
+      "admitted": 34,
+      "quarantine": 57,
       "rejected": 3
     },
     "CONTENT_MODERATION_GENERAL": {
-      "admitted": 11,
-      "quarantine": 41,
-      "rejected": 12
+      "admitted": 19,
+      "quarantine": 51,
+      "rejected": 24
     },
     "CONTRACT_OBLIGATION_AUDIT_GENERAL": {
-      "admitted": 16,
-      "quarantine": 33,
-      "rejected": 5
+      "admitted": 20,
+      "quarantine": 44,
+      "rejected": 20
     },
     "CUSTOMER_TICKET_RESOLUTION_GENERAL": {
       "admitted": 2,
@@ -37,17 +37,18 @@
       "quarantine": 37
     },
     "FRAUD_RISK_GENERAL": {
-      "admitted": 10,
-      "quarantine": 31,
-      "rejected": 3
+      "admitted": 12,
+      "quarantine": 49,
+      "rejected": 13
     },
     "INVOICE_LEDGER_RECONCILE_GENERAL": {
       "admitted": 1,
       "quarantine": 49
     },
     "LLM_OUTPUT_EVALUATION_GENERAL": {
-      "admitted": 12,
-      "quarantine": 28
+      "admitted": 20,
+      "quarantine": 39,
+      "rejected": 11
     },
     "MEDIA_FORENSIC_VERIFY_GENERAL": {
       "quarantine": 4
@@ -62,8 +63,8 @@
       "rejected": 1
     },
     "SECURITY_REVIEW_GENERAL": {
-      "admitted": 20,
-      "quarantine": 30
+      "admitted": 35,
+      "quarantine": 45
     },
     "SMART_CONTRACT_AUDIT_GENERAL": {
       "admitted": 5,
@@ -81,6 +82,54 @@
     }
   },
   "row_hashes_admitted": [
+    "754a8d0698c407086b9278ed3954c3053ee77b941bb599ebd797b5d7fd87a5fd",
+    "d6a4e9950f31facdf85ef4de4acfcd0c65be0d46be531933bb5217486e7f6a33",
+    "6f47d8a7ccc4567cdb7d8a2e9a88986eb096938ba97d8a468783659383f46aed",
+    "d2eefada0fb57f20398b117fcc8c35fc0741a2f38126fdf1ef2833a91d4138ab",
+    "dd4c78420365d742f991ada35f7b85f8de92593ed37b13c184df6fbec2dc5d4b",
+    "4f53c727adc627a6d1febf9e7854082c365daf2fabaf721b0aa2169d3c46b154",
+    "1e9f91de3171f2c80ae9b8fc8fc2570e206a3d26f6658910fc68fb0523770d93",
+    "092b3b2d0a3ac4617368ba0c8a6755f4b6132c880058bd084abd2d55a9af82ab",
+    "36d76d7c1b616874dccd569feb0158c30c499951a0c24ae7c005325371f7816a",
+    "84b91d291666d4ba5307ee53c113a14c58b74d169d5d3ffe2664d558e6881121",
+    "76a74c9c75f38ee3081c68eb121fc9a8f9273257506eef3c9b4380fe6e730a49",
+    "b4edbcf603d6cc2d9199d6db209f5e35c3f534764b7b7de289d2a29542d786f7",
+    "a963a7a868bf0a32751554fbae25faa572eff776b06848149ef75de21642ed26",
+    "b5e58f10c8674fc54de07fbe795ec3ee487374b6e20bb31b92dfebee48a82eb4",
+    "4fa8de1323cca8f57b466bac373d0166b9628e16da987e0461ddcc072964b937",
+    "e7b0498686eae82a6ba9b89f1713544458567dbce8a5a00883f0f6395d83dcac",
+    "4dd6e17cb732eee0de477294a5bf46a4150e076fe37edaf3f6d2f70cbf440c0a",
+    "b9c2bb8e79d835cdc4a827ab9b32fbd487b610c872b8012f8f5e7634357d3cb3",
+    "9d85f94c6a68b6b63c17d0c4f972cef5b79b29abf8a4f9e126d0f23714cc2bb6",
+    "d87d421d0cc79c7acd09c448c4a4463805d1f2916bf9f9770c2830102028e9a4",
+    "8ba9c32d7aa3cd8228bd4e99fd79949fa89376d0c4d2e7b60efe4101a9307701",
+    "48393f86debf806626bf1d3f4bd4e31649541d5804df302c27bbab525e3165cd",
+    "b8c258676113b5eca42393e98d3f5645f1d3a09c361eff8ce41dc0393ca7d318",
+    "9c47a03b8503a14425b09cc7f075f3ffc4ece257fb63487631292685562ca3a9",
+    "1cc9b72caa65c12deac248dcb97743ad8ae9d0dadddd779e1e9ea2a8fbfa0990",
+    "5c2a5ee521d331c1e3fb38b24f875bd4b33b2cd84962783477ff6b5a5a51c70a",
+    "3ff55a7a45f659bc227777d7051e8c3ce78c122f5366b615131a71e0111dfd6d",
+    "4cba693512bc79c096bf6ddfd002a6b20426920efc5d9532403e6c829238fe04",
+    "4194efcee7e34291508886ccd94e8870eafe11cb3d1da0a5e3e64a86fe20a2c5",
+    "a42d288bbfab3c4c18d17e97cfc321ba026ada146ca1930c70911e5a0f578ce4",
+    "19419fd311b8df35eac56b6a9b0bb7e0b4f0789e634450be9d48806be389d422",
+    "25f588029029c8fdd1f62223c3ba224dbe195d699c70619d0fd2b0e5cca8f827",
+    "9e912ef82dcbf95a75853094cba761f38f1cf0f5bb3a6dd6e76c37d34e34ca97",
+    "fd47d13c2cefc07d2f7bc363d8303db6d3d7fa9a455bd665bdf787f9bf5a9af6",
+    "8187a1929085eb2e906d3ff2f8420b9600c4598f4d7745bf536d5169e791618a",
+    "cb78065949f610514f43159277435301d90f74ee861014beeba9e252534b4f2f",
+    "d0c286e70a7b2728511b29d9950f4fa624a598dbaf9d65216c8d9374029f53a0",
+    "f2f588e0ecfa46b466893d1ac8e934e8c06c255e3a231d7142e240d556b0df66",
+    "424c4a2cb32f45945f1aad3b09c01ac4905b939a32dd62109208dcd96dfd64d9",
+    "7665962c855864068a0c799efb5fe368e5d69fc219c68df4c0ec3817eb892393",
+    "9b10ab6dd903d67111867084e4db7b9e134ad42402081217daa52941a8fc61fa",
+    "c151b4ea45ee71ad8c97ed3b486da6fdb5c66d9078561b010de91eac005c5145",
+    "2ba7bcfaf643b14986855106bff6cde2fa9a5996886eb9d984af2cb62e4d1d8f",
+    "0f68eaff65e89b00d1d6f928ebc5a642e5424088bfa87f38e3d7c59908eba53a",
+    "0a2d9a989f72812ec2e3919abc0020decd100213a5c85c485cd23661151df327",
+    "976cbc5527b97143a9de4cbd1eab12054abf3df88e546e41b204f492f789c634",
+    "3f25127988bfe30c7d4f4af2f3132b024c60393ad6f3f2102dda8fb4b3a3ed7c",
+    "e586d072b4c0de90b710c7b354c24b82b637038b5306447bdb39666856cc171e",
     "78ac9859f88b66874d4e14562b1f535d7816f3986611a9313eddc7a76ec5528d",
     "0cec2c4cb37c704f9d72e29d3dcfd2010426c129643fed18abeaa128012fcd89",
     "27ab06334678c015e7c83df88f612f617dcac41ea179e59f5ec9abb1860aecbd",
@@ -192,21 +241,27 @@
     "1c9a2f21f4bd37aa57f994d17c100c0227a154b8a00557e734c299d293718817"
   ],
   "upload_files": {
-    "CODE_REVIEW_GENERAL.jsonl": "30651337aea874f60e6081d088567bb279cc5e2bd393c9527b63520301b5b13c",
-    "CONTENT_MODERATION_GENERAL.jsonl": "74827183c1330ad50cf0eed19cb1e13ab6c1c6a71fa9376576139b7560d1ff67",
-    "CONTRACT_OBLIGATION_AUDIT_GENERAL.jsonl": "a5c36228be2b38f7cd728cfc03ffa68435871b4f9c47f8a45cc9d00c7cc4684e",
-    "CUSTOMER_TICKET_RESOLUTION_GENERAL.jsonl": "48dad42bfe93ab20d35bd8eb62a78f926d043b978966c0939c1adb561046e413",
-    "DOCUMENT_AUTHENTICITY_GENERAL.jsonl": "944c964a841a1f84c9084b1eefde9be7323d8db783cb127b0df1b9c3f593fabe",
-    "ENTITY_EXTRACTION_GENERAL.jsonl": "c4b27bd4c34d55f813091c92bd96fdffdfbe7ed318ad12a0a780c1f1e78829fd",
-    "FRAUD_RISK_GENERAL.jsonl": "84c7c3ae8affc4aa102ed874ededcca4788c641c08c68713d65a03e67ef012cc",
-    "INVOICE_LEDGER_RECONCILE_GENERAL.jsonl": "2f68d614b801b1ae21ca51b983679f84eb73338356e2f5e993cad8a95899d08b",
-    "LLM_OUTPUT_EVALUATION_GENERAL.jsonl": "6fa3a48ec86bf917308feee0b10d606ecfcf5952f92d114ced09499e0236648b",
-    "MEDIA_FORENSIC_VERIFY_GENERAL.jsonl": "f81ef4cbbe2a419a4c231a8088e190f9c727bc9e5c5193c8a1217c1d90d2a228",
-    "PACKAGE_STATUS_GENERAL.jsonl": "fe63e216159d480508ba1dd376d3d080eea282ad39099dda2ed6d660d647b337",
-    "REGRESSION_VERIFY_GENERAL.jsonl": "3dbe24e599706c503d4145912e09a43ec564eda46a699cbb43d7bc989ed6a626",
-    "SECURITY_REVIEW_GENERAL.jsonl": "da6e6ee1f19d5c7f2dff8c146072ea470abc6bcb50f97778507faaa13ebe5a8b",
-    "SMART_CONTRACT_AUDIT_GENERAL.jsonl": "97c99baa8ac8de85c39a790d9ecd4b008d913bae9c180b15b3f3c288ded0b256",
-    "SOCIAL_BOT_DETECTION_GENERAL.jsonl": "b2e423805e50d9e4604ad079a9c707e59524d70bc187bae4f565c4b412f7ae1f",
-    "TEXT_SUMMARIZATION_GENERAL.jsonl": "52a03ccfe20002fe9f8aad0374ab14348378428e1e7642ba8fa68f4a9eed3e10"
+    "rows/CODE_REVIEW_GENERAL.jsonl": "30651337aea874f60e6081d088567bb279cc5e2bd393c9527b63520301b5b13c",
+    "rows/CONTENT_MODERATION_GENERAL.jsonl": "74827183c1330ad50cf0eed19cb1e13ab6c1c6a71fa9376576139b7560d1ff67",
+    "rows/CONTRACT_OBLIGATION_AUDIT_GENERAL.jsonl": "a5c36228be2b38f7cd728cfc03ffa68435871b4f9c47f8a45cc9d00c7cc4684e",
+    "rows/CUSTOMER_TICKET_RESOLUTION_GENERAL.jsonl": "48dad42bfe93ab20d35bd8eb62a78f926d043b978966c0939c1adb561046e413",
+    "rows/DOCUMENT_AUTHENTICITY_GENERAL.jsonl": "944c964a841a1f84c9084b1eefde9be7323d8db783cb127b0df1b9c3f593fabe",
+    "rows/ENTITY_EXTRACTION_GENERAL.jsonl": "c4b27bd4c34d55f813091c92bd96fdffdfbe7ed318ad12a0a780c1f1e78829fd",
+    "rows/FRAUD_RISK_GENERAL.jsonl": "84c7c3ae8affc4aa102ed874ededcca4788c641c08c68713d65a03e67ef012cc",
+    "rows/INVOICE_LEDGER_RECONCILE_GENERAL.jsonl": "2f68d614b801b1ae21ca51b983679f84eb73338356e2f5e993cad8a95899d08b",
+    "rows/LLM_OUTPUT_EVALUATION_GENERAL.jsonl": "6fa3a48ec86bf917308feee0b10d606ecfcf5952f92d114ced09499e0236648b",
+    "rows/MEDIA_FORENSIC_VERIFY_GENERAL.jsonl": "f81ef4cbbe2a419a4c231a8088e190f9c727bc9e5c5193c8a1217c1d90d2a228",
+    "rows/PACKAGE_STATUS_GENERAL.jsonl": "fe63e216159d480508ba1dd376d3d080eea282ad39099dda2ed6d660d647b337",
+    "rows/REGRESSION_VERIFY_GENERAL.jsonl": "3dbe24e599706c503d4145912e09a43ec564eda46a699cbb43d7bc989ed6a626",
+    "rows/SECURITY_REVIEW_GENERAL.jsonl": "da6e6ee1f19d5c7f2dff8c146072ea470abc6bcb50f97778507faaa13ebe5a8b",
+    "rows/SMART_CONTRACT_AUDIT_GENERAL.jsonl": "97c99baa8ac8de85c39a790d9ecd4b008d913bae9c180b15b3f3c288ded0b256",
+    "rows/SOCIAL_BOT_DETECTION_GENERAL.jsonl": "b2e423805e50d9e4604ad079a9c707e59524d70bc187bae4f565c4b412f7ae1f",
+    "rows/TEXT_SUMMARIZATION_GENERAL.jsonl": "52a03ccfe20002fe9f8aad0374ab14348378428e1e7642ba8fa68f4a9eed3e10",
+    "rows2/CODE_REVIEW_GENERAL.jsonl": "2bde2df0487502dbc218f53098b7c77ef83596192812057ea0ded86f005dba6e",
+    "rows2/CONTENT_MODERATION_GENERAL.jsonl": "fe45fde3ef595df5b898b90a2f29e45657bad95432fbdf0e447dee7b9ef3c234",
+    "rows2/CONTRACT_OBLIGATION_AUDIT_GENERAL.jsonl": "d33020c410c87e6fc07df02ede5e258a54ec706bdc15a60160ba9c7117dfaec7",
+    "rows2/FRAUD_RISK_GENERAL.jsonl": "3360f53bc116cb74a2738a00172841663ba511f31fb7eda64af82ea52aecdda5",
+    "rows2/LLM_OUTPUT_EVALUATION_GENERAL.jsonl": "3fb7664384d1b214f003e0186f027911a3023913915e4489936d1c61b6d9db66",
+    "rows2/SECURITY_REVIEW_GENERAL.jsonl": "65140928b65d730fb23ba8126dddb565ad39612b48d4000695ae1ad41afd2795"
   }
 }
